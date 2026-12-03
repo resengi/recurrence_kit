@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Replaced by the value of `flutter build web --base-href`. -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <title>recurrence_kit demo</title>
+  <meta name="description" content="Interactive demo of recurrence_kit: build a repeating schedule with its Flutter picker and watch its summary, next dates and JSON update as you go.">
+  <meta name="theme-color" content="#FBF8FF">
+
+  <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body { margin: 0; height: 100%; background: #FBF8FF; }
+    #loading {
+      position: fixed; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+      color: #1B1B21; font: 16px system-ui, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <div id="loading">Loading the demo…</div>
+  <script>
+    // On Flutter's first frame: remove the loading text and, when the demo
+    // is embedded in a page of the same site (the Open Source page of
+    // www.resengi.io), tell that page it has loaded. The demo name must match
+    // the card's data-slug there.
+    window.addEventListener('flutter-first-frame', function () {
+      var loading = document.getElementById('loading');
+      if (loading) loading.remove();
+      if (window.parent !== window) {
+        window.parent.postMessage(
+          { type: 'resengi:flutter-demo-ready', demo: 'recurrence-kit' },
+          window.location.origin
+        );
+      }
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

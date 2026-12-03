@@ -1,10 +1,10 @@
 name: recurrence_kit_example
 description: Example app demonstrating the recurrence_kit package.
-publish_to: none
+publish_to: "none"
 
 environment:
-  sdk: ^3.10.1
-  flutter: ">=3.27.0"
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
@@ -12,6 +12,7 @@ dependencies:
   recurrence_kit:
     path: ../
   intl: ^0.20.2
+  material_ui: ^1.11.1
 
 dev_dependencies:
   flutter_test:

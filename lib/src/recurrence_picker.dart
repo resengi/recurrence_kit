@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'calendar.dart';
 import 'format_helpers.dart';
@@ -10,6 +10,10 @@ import 'recurrence_picker_theme.dart';
 import 'recurrence_rule.dart';
 
 /// An inline recurrence rule editor.
+///
+/// Built from Material widgets, it needs a [Material] ancestor from
+/// `material_ui`, which `material_ui`'s [MaterialApp] and [Scaffold]
+/// provide.
 ///
 /// A controlled widget: it renders [rule] and owns no recurrence state of
 /// its own. Every accepted edit builds one complete replacement rule from
@@ -940,7 +944,9 @@ class _DayOfWeekSelector extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-      children: [for (final day in _orderedDays) _dayCircle(day)],
+      children: [
+        for (final day in _orderedDays) Flexible(child: _dayCircle(day)),
+      ],
     );
   }
 

@@ -123,18 +123,16 @@ void main() {
         'Monthly on the 31st, skipping months without that day',
       );
       expect(
-        _rule(
-          MonthlyByDay(interval: 3, day: 29, missingDay: MissingDay.skip),
-        ).displayText,
+        _rule(MonthlyByDay(interval: 3, day: 29, missingDay: MissingDay.skip))
+            .displayText,
         'Every 3 months on the 29th, skipping months without that day',
       );
     });
 
     test('monthly by weekday', () {
       expect(
-        _rule(
-          MonthlyByWeekday(position: WeekPosition.second, weekday: 2),
-        ).displayText,
+        _rule(MonthlyByWeekday(position: WeekPosition.second, weekday: 2))
+            .displayText,
         'Monthly on the 2nd Tuesday',
       );
       expect(
@@ -160,15 +158,13 @@ void main() {
         'Yearly on February 29, using Feb 28 in non-leap years',
       );
       expect(
-        _rule(
-          Yearly(month: 2, day: 29, missingDay: MissingDay.skip),
-        ).displayText,
+        _rule(Yearly(month: 2, day: 29, missingDay: MissingDay.skip))
+            .displayText,
         'Yearly on February 29, skipping non-leap years',
       );
       expect(
-        _rule(
-          Yearly(month: 2, day: 28, missingDay: MissingDay.skip),
-        ).displayText,
+        _rule(Yearly(month: 2, day: 28, missingDay: MissingDay.skip))
+            .displayText,
         'Yearly on February 28',
       );
     });
