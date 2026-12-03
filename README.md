@@ -38,7 +38,7 @@ Add the package to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  recurrence_kit: ^0.2.0
+  recurrence_kit: ^0.3.0
 ```
 
 Then run:

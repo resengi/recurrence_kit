@@ -1,3 +1,12 @@
+## 0.3.0
+
+> Note: This release has breaking changes.
+
+ - **BREAKING** **FEAT**: Updating to material_ui ([#3](https://github.com/resengi/recurrence_kit/issues/3)). ([b5067c6c](https://github.com/resengi/recurrence_kit/commit/b5067c6cbb45410f8f00ebc5f49f8d21a1d0e4eb))
+
+    Updating the recurrence kit to use material_ui and changing the CI pipeline to modernize it.
+
+
 ## 0.2.0
 
 > Note: This release has breaking changes.
