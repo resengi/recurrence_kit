@@ -1,21 +1,14 @@
 # recurrence_kit example
 
-A single-screen demo app that exercises all three layers of the `recurrence_kit` package: the picker widget, the rule model, and the computation engine.
+A single-screen demo app that exercises all three layers of the `recurrence_kit` package: the picker widget, the rule model, and the computation engine. It runs live, built from the latest release, at [www.resengi.io/recurrence_kit](https://www.resengi.io/recurrence_kit/).
 
 ## Setup
 
-From the example directory:
+Like the package, the example needs Flutter 3.47 or later. In the repository its web folder is checked in, so from the example directory `flutter run -d chrome` runs it as it is. Its other platform folders are not: create those you run on (`--empty` keeps `flutter create` from adding a test of its own), then run it:
 
 ```bash
-cd recurrence_kit/example
-flutter pub get
+flutter create --empty --platforms=android,ios .
 flutter run
-```
-
-If the platform directories (`ios/`, `android/`, etc.) are missing after a fresh clone, regenerate them:
-
-```bash
-flutter create .
 ```
 
 ## What the app shows

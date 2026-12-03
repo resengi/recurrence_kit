@@ -43,9 +43,8 @@ void main() {
 
     test('monthly by day', () {
       expect(
-        _rule(
-          MonthlyByDay(interval: 3, day: 31, missingDay: MissingDay.skip),
-        ).toJson()['pattern'],
+        _rule(MonthlyByDay(interval: 3, day: 31, missingDay: MissingDay.skip))
+            .toJson()['pattern'],
         {
           'kind': 'monthlyByDay',
           'interval': 3,
@@ -57,9 +56,8 @@ void main() {
 
     test('monthly by weekday', () {
       expect(
-        _rule(
-          MonthlyByWeekday(position: WeekPosition.last, weekday: 5),
-        ).toJson()['pattern'],
+        _rule(MonthlyByWeekday(position: WeekPosition.last, weekday: 5))
+            .toJson()['pattern'],
         {
           'kind': 'monthlyByWeekday',
           'interval': 1,

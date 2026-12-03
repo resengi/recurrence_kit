@@ -1,0 +1,13 @@
+{
+  "name": "recurrence_kit demo",
+  "short_name": "Recurrence",
+  "description": "Interactive demo of recurrence_kit: recurrence rules, their next dates and a Flutter picker.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FBF8FF",
+  "theme_color": "#FBF8FF",
+  "icons": [
+    { "src": "icons/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

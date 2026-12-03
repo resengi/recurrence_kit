@@ -727,27 +727,21 @@ void main() {
     final lastDay = DateTime(limit.year, limit.month, limit.day);
     final daily = _rule(Daily());
 
-    test(
-      'nextOccurrences returns the requested count when the last of them is that day',
-      () {
-        expect(_next(daily, lastDay, 1), [lastDay]);
-      },
-    );
+    test('nextOccurrences returns the requested count when the last of them is that day', () {
+      expect(_next(daily, lastDay, 1), [lastDay]);
+    });
 
-    test(
-      'occurrencesInRange returns every date through a range ending on that day',
-      () {
-        final start = DateTime(lastDay.year, lastDay.month, lastDay.day - 2);
-        expect(
-          RecurrenceEngine.occurrencesInRange(daily, start, start, lastDay),
-          [
-            start,
-            DateTime(lastDay.year, lastDay.month, lastDay.day - 1),
-            lastDay,
-          ],
-        );
-      },
-    );
+    test('occurrencesInRange returns every date through a range ending on that day', () {
+      final start = DateTime(lastDay.year, lastDay.month, lastDay.day - 2);
+      expect(
+        RecurrenceEngine.occurrencesInRange(daily, start, start, lastDay),
+        [
+          start,
+          DateTime(lastDay.year, lastDay.month, lastDay.day - 1),
+          lastDay,
+        ],
+      );
+    });
 
     test('single-occurrence queries on that day', () {
       expect(RecurrenceEngine.occursOnDate(daily, lastDay, lastDay), isTrue);

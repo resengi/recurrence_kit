@@ -12,6 +12,8 @@ A standalone recurrence rule system for Flutter — sealed data models, a comput
 |:---:|:---:|:---:|:---:|
 | ![Daily](https://raw.githubusercontent.com/resengi/recurrence_kit/main/assets/example_daily.png) | ![Weekly](https://raw.githubusercontent.com/resengi/recurrence_kit/main/assets/example_weekly.png) | ![Monthly](https://raw.githubusercontent.com/resengi/recurrence_kit/main/assets/example_monthly.png) | ![Yearly](https://raw.githubusercontent.com/resengi/recurrence_kit/main/assets/example_yearly.png) |
 
+**[Try the live demo](https://www.resengi.io/recurrence_kit/)** to build a schedule with the picker yourself, in your browser.
+
 ## Features
 
 - Immutable `RecurrenceRule` built from sealed pattern and end variants, so a rule cannot be in an invalid state
@@ -24,7 +26,11 @@ A standalone recurrence rule system for Flutter — sealed data models, a comput
 - Strict JSON serialization that round-trips every rule and ignores unknown keys
 - Human-readable display text (`"Every 2 weeks: Mon, Fri · for 10 times"`)
 - Fully themeable, controlled picker widget
-- Single dependency beyond Flutter (`intl`)
+- Two dependencies beyond Flutter: `intl`, and [`material_ui`](https://pub.dev/packages/material_ui), Flutter's Material library, for the picker
+
+## Requirements
+
+Flutter 3.47.0 or later, and an app built on [`material_ui`](https://pub.dev/packages/material_ui): `RecurrencePicker` is made of Material widgets and needs a `Material` ancestor from `material_ui` (its `MaterialApp` and `Scaffold` provide one).
 
 ## Installation
 
